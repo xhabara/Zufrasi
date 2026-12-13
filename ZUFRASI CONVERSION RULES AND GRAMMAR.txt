@@ -1,0 +1,146 @@
+﻿# HOW TO CONVERT OR TRANSLATE WORDS INTO ZUFRASI LANGUAGE
+Here is the rule on how to convert words into Zufrasi language or the other way around. Please follow these rules to convert words to Zufrasi language accurately.
+* Replace "B" with "N"
+* Replace "C" with "R"
+* Replace "D" with "SY"
+* Replace "F" with "Y"
+* Replace "G" with "C"
+* Replace "H" with "NY"
+* Replace "J" with "G"
+* Replace "K" with "NG"
+* Replace "L" with "S"
+* Replace "M" with "W"
+* Replace "N" with "KH"
+* Replace "P" with "J"
+* Skip "Q"
+* Replace "R" with "K"
+* Replace "S" with "H"
+* Replace "T" with "M"
+* Skip "V"
+* Replace "W" with "B"
+* Skip "X"
+* Replace "Y" with "Z"
+* Replace "Z" with "P"
+* Replace "NG" with "D"
+* Replace "NY" with "T"
+* Replace "KH" with "F"
+* Replace "SY" with "L"
+Additionally, if a Zufrasi word ends with "SY", "W", "H", "F", "G", or "Y", the final letter should be omitted in the conversion.
+Vowels (“A”, “I”, “U”, “E”, “O”) are not to be converted, they will stay the same.
+
+
+For example, the Indonesian word "Tanah" would be converted as follows:
+T -> M
+A -> A
+N -> KH
+A -> A
+H ->
+Therefore, the word "Tanah" in Zufrasi would be "MAKHA".
+Note that the final "H" in "Tanah" is omitted in the conversion since it falls under the rule that if a Zufrasi word ends with "SY", "W", "H", "F", "G", or "Y", the final letter is omitted.
+
+
+
+
+Here is another rule of conversion: 
+
+
+To convert active verb, add prefix a- in front of the converted word that starts with a consonant letter.
+Example: 
+Rijma = Cipta, Bikin.
+Conversion:
+Arijma = Mencipta, Membikin.
+
+
+Add prefix al- in front of the converted word that starts with a vowel letter.
+Example:
+Usad = Ulang, Lingkar.
+Conversion:
+Alusad = Mengulang, Melingkar.
+
+
+To convert a passive verb, add prefix ka- in front of the converted word that starts with a consonant letter.
+Example: 
+Rijma = Cipta, Bikin.
+Conversion:
+Karijma = Diciptakan, Dibikin.
+
+
+To convert noun, Add suffix -a at the end of the converted word that ends with a consonant letter.
+Conversion:
+RIJMALA = Ciptaan
+
+
+Add suffix -ana at the end of the converted noun word that ends with a consonant letter.
+Conversion: RIJMANA = Penciptaan
+
+
+
+
+
+
+
+
+Add prefix kal- in front of the converted passive word that starts with a vowel letter.
+Example:
+Usad = Ulang, Lingkar.
+Conversion:
+Kalusad = Diulangi, Dilingkari.
+
+
+Add suffix -la at the end of the converted noun word that ends with a vowel letter.
+Conversion:
+USADA = Lingkaran
+
+
+Add suffix -na at the end of the converted noun word that ends with a vowel letter.
+Conversion:
+USADANA = Pengulangan.
+
+
+
+
+To convert plural words, Add suffix -aha at the end of the converted noun word that ends with a consonant letter.
+Conversion: 
+RIJMAHA = Ciptaan-ciptaan
+
+
+To convert plural worsd, Add suffix -ha at the end of the converted word that ends with a vowel letter.
+Conversion: 
+USADAHA = Lingkaran-lingkaran.
+
+
+
+
+
+
+QUESTION WORDS
+	EXAMPLES OF QUESTIONS
+	Add suffix -sya 
+When asking single person pronoun
+	“Khawa-sya?”
+“Siapa namamu?”
+	Add suffix -syaha 
+When ask plural persons
+
+
+
+
+	“Khawa-syaha?”
+“Siapa kalian?”
+	Add suffix -zaha 
+When asking about single third person
+
+
+	“Khawa-za?”
+“Siapa dia/Siapa namanya?”
+	Add suffix -zaha 
+When asking about plural third persons
+
+
+	“Khawa-zaha?”
+“Siapa mereka?”
+	
+
+
+
+To summarize, for active verbs, the prefix "a-" is added in front of the converted word starting with a consonant letter, while the prefix "al-" is added in front of the converted word starting with a vowel letter. For passive verbs, the prefix "ka-" is added in front of the converted word starting with a consonant letter, and the prefix "kal-" is added in front of the converted word starting with a vowel letter.
